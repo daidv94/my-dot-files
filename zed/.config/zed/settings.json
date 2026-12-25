@@ -7,6 +7,9 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "active_pane_modifiers": {
+    "inactive_opacity": 1.0
+  },
   "cursor_blink": false,
   "markdown_preview": {
     "font_family": "Lilex",
@@ -106,3 +109,4 @@
     "mode": "eager",
   },
 }
+
