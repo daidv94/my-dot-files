@@ -1,31 +1,120 @@
-tap "aws/tap"
+tap "atlassian/acli"
+tap "aws/tap", trusted: true
 tap "homebrew/bundle"
-tap "raine/workmux"
+tap "jandedobbeleer/oh-my-posh", trusted: true
+tap "osx-cross/arm", trusted: true
+tap "osx-cross/avr", trusted: true
+tap "qmk/qmk", trusted: true
+tap "raine/workmux", trusted: { formulae: ["workmux"] }
+tap "robusta-dev/krr", trusted: true
+tap "symfony-cli/tap", trusted: true
+# Cryptography and SSL/TLS Toolkit
+brew "openssl@4"
+# Data serialization system
+brew "avro-c"
+# Clone of cat(1) with syntax highlighting and Git integration
 brew "bat"
+# Zstandard is a real-time compression algorithm
+brew "zstd"
+# Google's own build tool
+brew "bazel"
+# Cloudflare Tunnel client (formerly Argo Tunnel)
+brew "cloudflared"
+# Command-line interface for SQLite
+brew "sqlite"
+# Dependency Manager for PHP
+brew "composer"
+# Convert text between DOS, UNIX, and Mac formats
+brew "dos2unix"
+# Modern, maintained replacement for ls
 brew "eza"
+# Simple, fast and user-friendly alternative to find
 brew "fd"
+# Play, record, convert, and stream select audio and video codecs
 brew "ffmpeg"
+# Command-line fuzzy finder written in Go
 brew "fzf"
+# Interact with Google Gemini AI models from the command-line
+brew "gemini-cli"
+# GitHub command-line tool
+brew "gh"
+# Distributed revision control system
+brew "git"
+# Syntax-highlighting pager for git and diff output
 brew "git-delta"
+# Tools and libraries to manipulate images in select formats
 brew "imagemagick"
+# Lightweight and flexible command-line JSON processor
 brew "jq"
+# Tool that can switch between kubectl contexts easily and create aliases
 brew "kubectx"
+# Simple terminal UI for git commands
+brew "lazygit"
+# Securely transfers data between computers
+brew "magic-wormhole"
+# MongoDB Shell to connect, configure, query, and work with your MongoDB database
 brew "mongosh"
+# Open source relational database management system
 brew "mysql-client"
+# PDF rendering library (based on the xpdf-3.0 code base)
 brew "poppler"
+# Framework for managing multi-language pre-commit hooks
 brew "pre-commit"
+# Password generator
+brew "pwgen"
+# Persistent key-value database, with built-in net interface
 brew "redis"
+# Search tool like grep and The Silver Searcher
 brew "ripgrep"
+# 7-Zip is a file archiver with a high compression ratio
 brew "sevenzip"
+# Cross-shell prompt for astronauts
+brew "starship"
+# Organize software neatly under a single directory tree (e.g. /usr/local)
 brew "stow"
+# User interface to the TELNET protocol
 brew "telnet"
+# Tool to generate documentation from Terraform modules
 brew "terraform-docs"
+# Detect compliance and security violations across Infrastructure as Code
 brew "terrascan"
+# Linter for Terraform files
 brew "tflint"
+# Official tldr client written in Rust
 brew "tlrc"
+# Terminal multiplexer
 brew "tmux"
+# Display directories as trees (with optional color/HTML output)
 brew "tree"
+# Extremely fast Python package installer and resolver, written in Rust
+brew "uv"
+# Internet file retriever
 brew "wget"
-brew "raine/workmux/workmux"
+# Blazing fast terminal file manager written in Rust, based on async I/O
 brew "yazi"
+# Feature-rich command-line audio/video downloader
+brew "yt-dlp"
+# Shell extension to navigate your filesystem faster
 brew "zoxide"
+# Atlassian Cloud CLI (Teamwork Graph CLI is now recommended — see caveats)
+brew "atlassian/acli/acli", trusted: true
+# eks-node-viewer is a tool for visualizing dynamic node usage within an EKS cluster.
+brew "aws/tap/eks-node-viewer"
+# Prompt theme engine for any shell
+brew "jandedobbeleer/oh-my-posh/oh-my-posh", link: false
+# GNU compiler collection for AVR 8-bit and 32-bit Microcontrollers
+brew "osx-cross/avr/avr-gcc@9"
+# Kubernetes Resource Recommender by Robusta
+brew "robusta-dev/krr/krr"
+# Symfony CLI helps Symfony developers manage projects, from local code to remote infrastructure
+brew "symfony-cli/tap/symfony-cli"
+# Icon-only font providing Nerd Fonts symbols for terminal fallback
+cask "font-symbols-only-nerd-font"
+# UI for Kubernetes
+cask "headlamp"
+# Reverse proxy, secure introspectable tunnels to localhost
+cask "ngrok"
+# GPU-accelerated cross-platform terminal emulator and multiplexer
+cask "wezterm@nightly"
+# CLI for interacting with the Wiz platform
+cask "wizcli"
