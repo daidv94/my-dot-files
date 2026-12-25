@@ -106,18 +106,19 @@ alias tf='terraform'
 alias tg='terragrunt'
 alias golint='golangci-lint'
 alias cd='z'
-alias h='heroku'
 alias a='aws'
 alias n='nvim'
 alias vim='nvim'
 alias vi='nvim'
 alias c='code'
 alias s='stern'
-alias dc='docker-compose'
+alias dc='docker compose'
 alias b='bat'
 alias le="eza --color=always --long --git --no-filesize --icons=always --no-time --no-user --no-permissions"
 alias gc="gcloud"
 alias k9s="TERM=xterm-256color k9s" # Identical rendering in tmux and normal emulator
+alias lg="lazygit"
+alias wiz="wizcli"
 
 /usr/bin/ssh-add -A > /dev/null 2>&1
 

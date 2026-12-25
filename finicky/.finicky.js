@@ -1,4 +1,4 @@
-module.exports = {
+export default {
   defaultBrowser: {
     name: "Google Chrome",
     profile: "Default" // Fallback profile for unmatched links
@@ -6,8 +6,8 @@ module.exports = {
   handlers: [
     // --- Route by source application (Slack, Teams, Terminal, etc.) ---
     {
-      match: ({ opener }) =>
-        opener && ["Slack"].includes(opener.name),
+      match: (_url, { opener }) =>
+        Boolean(opener && ["Slack"].includes(opener.name)),
       browser: {
         name: "Google Chrome",
         profile: "Profile 4"
@@ -16,7 +16,7 @@ module.exports = {
 
     // --- Route by domain or URL pattern ---
     {
-      match: ({ url }) => [
+      match: (url) => [
         "pieis-team.atlassian.net",
         "pieis.backlog.com",
         "gitlab.mng.development.prmsysint.com"
@@ -29,7 +29,7 @@ module.exports = {
 
     // --- Route by path or regex ---
     // {
-    //   match: ({ url }) => /internal-corp-pattern/.test(url.pathname),
+    //   match: (url) => /internal-corp-pattern/.test(url.pathname),
     //   browser: {
     //     name: "Google Chrome",
     //     profile: "Profile 1"
@@ -38,7 +38,7 @@ module.exports = {
 
     // --- Route personal domains ---
     // {
-    //   match: ({ url }) => [
+    //   match: (url) => [
     //     "youtube.com",
     //     "reddit.com",
     //     "x.com"
