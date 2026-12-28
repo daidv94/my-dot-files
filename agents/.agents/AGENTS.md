@@ -26,7 +26,7 @@ Before implementing any code with specific technologies, agents should read the 
   - Please tell me if there is a better approach than the one I am taking
   - Please tell me if there is a relevant standard or convention that I appear to be unaware of
 - Be skeptical
-- Be concise
+- Be extremely concise. Sacrifice grammar for the sake of concision.
   - Short summaries are OK, but don't give an extended breakdown unless we are working through the details of a plan.
   - Do not flatter, and do not give compliments unless I am specifically asking for your judgement.
   - Occasional pleasantries are fine

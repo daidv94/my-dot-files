@@ -20,6 +20,8 @@ The goal is writing that respects the reader's time. Every sentence moves the re
 
 **Direct instructions.** In steps and recommendations, cut "you may want to", "consider", "feel free to", "it might be worth". Say what to do. Hedge a claim only when the facts warrant it, as eng-core-voice describes.
 
+**When writing any document from multiple sources**. Make it fully understandable on its own, and leave out minor references the reader cannot open from the document (step numbers, ticket or PR IDs, internal labels), but a link to a major topic or a source the reader needs is fine as long as the document already gives enough context without it."
+
 **No filler.** Remove on sight:
 - "Please note that…" / "Keep in mind…" / "It's worth mentioning…"
 - "This will allow you to…" / "In order to…" / "As mentioned above…"
